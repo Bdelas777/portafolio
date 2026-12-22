@@ -23,10 +23,15 @@ const experience = {
   items: [
     {
       company: 'SAP',
-      position: 'Software Developer Next Gen ',
-      duration: ' Apr 2026 - Now',
+      position: 'Software Developer Next Gen',
+      duration: 'Apr 2026 - Now',
       bullets: [
-        'To see',
+        'Built a RAG-based knowledge system with Docusaurus and Claude Code, plus custom automation skills for SAP BTP credential rotation and repetitive maintenance, cutting manual intervention and onboarding time.',
+        'Contributed to SAP’s AWS Sustainability Report by pulling real-time VM usage data and building a Python/PostgreSQL forecasting model to project infrastructure demand and capacity growth.',
+        'Developed a GCP quota-monitoring service in Python (Celery, running every 4 hours) that proactively flags at-risk processes, reducing GCP memory-related failures by 30%.',
+        'Optimized the Jenkins CI/CD pipeline, cutting deployment verification time from 35 to 28 minutes (20% faster).',
+        'Scaled automated test coverage from 4% to 70% (Cypress, Vitest) using Claude with practical examples to accelerate test generation.',
+        'Partnered with Security to enforce compliance standards, building tracking tools for quota governance and test coverage reporting.',
       ],
     },
     {
@@ -116,6 +121,8 @@ const education = {
     'B.S. in Computer Science from Tecnológico de Monterrey, complemented by AWS certifications, industry courses, and continuous self-directed learning across the full stack.',
   items: [
     { institution: 'Tecnológico de Monterrey', degree: 'B.S. in Computer Science', duration: '2021 – 2025' },
+    { institution: 'SAP', degree: 'Joule Studio Developer', duration: 'Dec 2026' },
+    { institution: 'Microsoft', degree: 'Aspectos básicos de la inteligencia artificial de Azure', duration: 'Oct 2026' },
     { institution: 'Udemy', degree: 'Python | machine learning', duration: 'Apr 2026' },
     { institution: 'Udemy', degree: 'Python & Django | The complete web development course', duration: 'Mar 2026' },
     { institution: 'AWS', degree: 'AWS Certified Cloud Practitioner', duration: 'Aug 2024' },

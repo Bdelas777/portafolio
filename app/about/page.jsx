@@ -1,7 +1,7 @@
 const about = {
   title: "About Me",
   description:
-    "I am a Computer Science graduate from Tecnológico de Monterrey with professional experience in full stack development, robotic process automation, and iOS engineering. I have delivered enterprise solutions at C3.AI, KPMG, Cydsa, and Wizeline, and won the Swift Student Challenge in 2024 & 2025. Currently expanding into Artificial Intelligence and eager to build smarter, data-driven products.",
+    "I am a Computer Science graduate from Tecnológico de Monterrey with professional experience in full stack development, robotic process automation, and iOS engineering. I have delivered enterprise solutions at SAP, C3.AI, KPMG, Cydsa, and Wizeline, and won the Swift Student Challenge in 2024 & 2025. Currently expanding into Artificial Intelligence and eager to build smarter, data-driven products.",
   info: [
     { fieldname: "Name", fieldValue: "Bernardo de la Sierra", icon: "user", link: null },
     { fieldname: "Phone", fieldValue: "(+52) 231 205 2221", icon: "phone", link: "tel:+522312052221" },
