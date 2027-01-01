@@ -35,16 +35,6 @@ const experience = {
       ],
     },
     {
-      company: 'C3.ai',
-      position: 'AI Demand Planning Developer',
-      duration: 'Jan - Feb 2026',
-      bullets: [
-        'Built AI-powered supply-chain Demand Planning application',
-        'Leveraged ML models for accurate demand forecasts',
-        'Surfaced actionable AI recommendations, reducing manual planning effort',
-      ],
-    },
-    {
       company: 'KPMG',
       position: 'IT Auditor',
       duration: 'Jun – Dec 2025',
