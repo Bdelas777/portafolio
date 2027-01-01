@@ -19,7 +19,7 @@ import { motion } from "framer-motion";
 const experience = {
   title: 'Work Experience',
   description:
-    'Full-stack engineer with hands-on experience across AI platforms, enterprise auditing, RPA automation, and product development. I have shipped production software at C3.ai, KPMG, Cydsa, Wizeline, and several startups, always focusing on measurable impact.',
+    'Full-stack engineer with hands-on experience across AI platforms, enterprise auditing, RPA automation, and product development. I have shipped production software at SAP, KPMG, Cydsa, Wizeline, and several startups, always focusing on measurable impact.',
   items: [
     {
       company: 'SAP',
